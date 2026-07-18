@@ -18,7 +18,7 @@ body{
 }
 
 .container{
-    width: 70%;
+    width: 50%;
     background-color: #FFFFFF;
     border-radius: 10px;
     display: flex;
@@ -115,4 +115,10 @@ body{
      border: none;
      cursor: pointer;
      text-shadow: 0px 0px 2px black;
+}
+
+@media (max-width: 1000px){
+    .container{
+        width: 90%;
+    }
 }
