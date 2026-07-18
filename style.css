@@ -1,0 +1,118 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Galindo&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=SUSE+Mono:ital@0;1&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #F5F3FF;
+    font-family: "SUSE Mono", sans-serif;
+
+}
+
+.container{
+    width: 70%;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.322);
+}
+
+.topo{
+    margin-bottom: 10px;
+    background-color: #7C3AED;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+    text-align: center;
+    color: white;
+}
+
+#produto{
+    margin: auto;
+    width: 80%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid rgb(158, 163, 163);
+    background-color: #f1f1f1;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+}
+
+#produto:focus{
+    border-color: #8B5CF6;
+    box-shadow: 0px 0px 8px rgba(146, 146, 146, 0.699);
+}
+
+.btadd{
+     color: white;
+    background-color: #8B5CF6;
+    padding: 8px;
+    border-radius: 8px;
+    margin: auto;
+    width: 80%;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.4s ease-in-out;
+}
+
+.btadd:hover{
+    box-shadow: 0px 3px 8px rgba(82, 81, 81, 0.575);
+}
+
+.btadd:active{
+    transform: scale(.98);
+}
+
+#msg{
+    margin: auto;
+    font-size: 18px;
+
+}
+
+.cor{
+    color: red;
+}
+
+#lista{
+    margin: auto;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.itens{
+    background-color: #c8aafc;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-radius: 8px;
+    
+
+
+}
+
+.btx{
+     background-color: #c8aafc;
+     font-size: 18px;
+     font-weight: bold;
+     color: white;
+     border: none;
+     cursor: pointer;
+     text-shadow: 0px 0px 2px black;
+}
