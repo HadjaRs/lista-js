@@ -46,3 +46,9 @@ function apagar(posicao){
     localStorage.setItem("gaveta", JSON.stringify(produtos));
     mostrarLista();
 }
+
+// Service Worker para PWA
+
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+}
